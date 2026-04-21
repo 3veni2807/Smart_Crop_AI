@@ -1,0 +1,13 @@
+{
+  "appId": "com.cropai.advisor",
+  "appName": "CropAI",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#1a1a1a"
+  }
+}
